@@ -15,4 +15,3 @@ Le code est principalement effectué en HTML, et nous avons réparti les tâches
 - Evan ZANZUCCHI est le chef de projet
 - Hugo : qui est developpeur back 
 
-***
