@@ -7,9 +7,9 @@ Dans cet onglet, le site nous demandera trois choses soit : la citation, le nom 
  - "L’accueil" qui contient notre page de garde 
  - "ajouter une citation" qui sera l'endroit ou nous ajouterons notre citation, 
  - "a propos" qui sera la page qui expliquera brièvement notre site 
- - "nous contacter" pour pouvoir nous demander des informations sur notre site
-Le code est principalement effectué en HTML, et nous avons réparti les tâches de la façon suivante : 
-  Au niveau des équipes, nous nous sommes répartis les taches sont différents rôles : 
+ - "nous contacter" pour pouvoir nous demander des informations sur notre site. 
+
+Le code est principalement effectué en HTML, et nous avons réparti les tâches de la façon suivante :  
 - Jeremy SELLAM et Mohamed ZAMMIT CHATTI se chargeront de l'interface
 - Wilhem HARAT et Victor BOULET se chargeront du wiki, de décrire à la fois le code et le site
 - Evan ZANZUCCHI est le chef de projet
