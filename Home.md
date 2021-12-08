@@ -2,7 +2,7 @@
 Il s'agit d'un site qui regroupera les différents citations de nos 2 années à l'Efrei Paris.
 Ce site permettra à l'utilisateur d'ajouter sa propre citation. Pour cela, nous avons ajouté un bouton sur la page de garde : "Ajouter une citation" ouvrant un nouvel onglet.
 Dans cet onglet, le site nous demandera trois choses soit : la citation, le nom et prénom de l'auteur, ainsi que l'année.
- Nous avons également une autre fonctionnalité qui comportera la citation du jour. Cette citation change tous les jours
+ Nous avons également une autre fonctionnalité qui comportera la citation du jour. Cette citation change tous les jours. 
  Au cadre de ce site, nous avons différents onglets : 
  - "L’accueil" qui contient notre page de garde 
  - "ajouter une citation" qui sera l'endroit ou nous ajouterons notre citation, 
